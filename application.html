@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admission Form</title>
+  </head>
+  <body>
+    <h1 style="text-align: center">Application Date for Admission</h1>
+    <p style="text-align: center">
+      <strong>Note:</strong> Form must be submitted at least 21 days prior to
+      the date
+    </p>
+    <fieldset>
+      <legend><h1>Personal Details</h1></legend>
+      <form action="">
+        <label for="name">Name:</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="enter name here"
+        /><br /><br />
+
+        <label for="add">Address:</label>
+        <input
+          type="text"
+          id="add"
+          name="address"
+          placeholder="enter address here"
+        /><br /><br />
+        <label for="email">Email :</label>
+        <input
+          type="email"
+          name=""
+          id="email"
+          placeholder="enter email here"
+          pattern="[@]{16}"
+        /><br /><br />
+        <label for="phno">Phone number :</label>
+        <input
+          type="tel"
+          name=""
+          id="phno"
+          pattern="[0-9]{10}"
+          maxlength="10"
+          minlength="10"
+          placeholder="enter mobile here"
+        /><br /><br />
+        <h2>Gender :</h2>
+
+        <input type="radio" name="gender" value="male" id="male" />
+        <label for="male">Male</label><br />
+
+        <input type="radio" name="gender" value="female" id="female" />
+        <label for="female">Female</label><br />
+
+        <input type="radio" name="gender" value="other" id="other" />
+        <label for="other">Other</label><br /><br />
+
+        <button>Submit</button>
+      </form>
+    </fieldset>
+  </body>
+</html>

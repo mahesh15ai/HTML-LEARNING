@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <fieldset>
+      <legend style="text-align: center"><h1>Application Form</h1></legend>
+      <form action="">
+        <label for="fname">Fullname :</label>
+        <input type="text" name="fullname" id="fname" />
+        <label for="contact">Contact :</label>
+        <input type="tel" name="contact" id="contact" />
+        <label for="age">Age :</label>
+        <input type="number" name="age" id="age" />
+        <label for="mail">Email :</label>
+        <input type="email" name="email" id="mail" />
+        <label for="date">DOB :</label>
+        <input type="datetime-local" name="DtaeOfBirth" id="date" />
+        <br /><br />
+        <label for="genz">Gender :</label>
+        <input type="radio" name="ganeder" id="genz" value="famale" />famale
+        <input type="radio" name="ganeder" id="genz" value="male" />male
+        <input type="radio" name="ganeder" id="genz" value="other" />other
+        <br /><br />
+        <label for="hobbies">Hobbies :</label>
+        <input type="checkbox" name="Hobbies" id="hobbies" value="playing" />
+        : playing
+        <input type="checkbox" name="Hobbies" id="hobbies" value="painting" />
+        : painting
+        <input type="checkbox" name="Hobbies" id="hobbies" value="reading" />
+        : reading
+        <input type="checkbox" name="Hobbies" id="hobbies" value="sleeping" />
+        : sleeping,<br />
+        <label for="addr">Address : </label>
+        <textarea name="address" id="addr" rows="5" cols="120"></textarea>
+
+        <label for="edu"> Education : </label>
+        <select name="Education" id="edu">
+          <option value="choose">CHOOSE</option>
+          <optgroup label="Bachelors">
+            <option value="BSC">BSC</option>
+            <option value="BCA">BCA</option>
+          </optgroup>
+
+          <optgroup label="Maters">
+            <option value="me">ME</option>
+            <option value="mca">MCA</option>
+          </optgroup>
+        </select>
+        <button>submit</button>
+      </form>
+    </fieldset>
+    <br /><br /><br /><br />
+    <form action="">
+      username :
+      <input type="text" autofocus placeholder="username" />
+      <input type="text"  />
+      <input type="text" disabled placeholder="DONT WRITE HERE " />
+      <input type="text" placeholder="DONT WRITE HERE " readonly />
+      <input
+        type="text"
+        placeholder="contact"
+        pattern="[0-9]{10}"
+      /><br />
+      <br />
+      <input type="date" min="2025-08-15" max="2025-08-30"><br>
+      <input type="checkbox"  >SQL
+      <input type="checkbox">JAVA
+      <input type="checkbox">PYTHON
+      <input type="checkbox">WEB-TECH
+
+      <br><br>
+      <input type="password" placeholder="password" size="100" pattern="[a-zA-Z0-9@]{8}">
+      
+      <button>submit</button>
+    </form>
+  </body>
+</html>
